@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国严业久一二三_国严业久品牌官网_一二三综合服务与资讯平台</title>
+<meta name="description" content="国严业久一二三品牌官网，汇聚国严业久一二三的服务体系、品牌资讯、精选内容与常见问答，为用户提供可信、清晰、便捷的一站式信息与服务入口。">
+<meta name="keywords" content="国严业久一二三,国严业久,一二三">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="canonical" href="https://www.guoyanyejius.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国严业久一二三",
+  "alternateName": "国严业久",
+  "url": "https://www.guoyanyejius.com/",
+  "description": "国严业久一二三是一个聚焦品牌服务、内容资讯与用户互动的综合信息平台。",
+  "foundingDate": "2016-03-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州"
+  }
+}
+</script>
+<style>
+  :root{
+    --primary:#1f4e5f;
+    --primary-dark:#133340;
+    --primary-light:#2f7a8c;
+    --accent:#d98324;
+    --accent-soft:#f6e7cf;
+    --ink:#1c2a30;
+    --ink-soft:#4a5c64;
+    --line:#dfe7ea;
+    --bg:#f4f8f9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(19,51,64,.08);
+    --shadow-hover:0 16px 40px rgba(19,51,64,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .btn{
+    display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+    font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+    transition:background .25s,color .25s,transform .2s,box-shadow .25s;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover,.btn-primary:focus{background:#bf6f18;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,131,36,.35)}
+  .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.15)}
+  .btn-outline{background:transparent;border-color:var(--primary-light);color:var(--primary)}
+  .btn-outline:hover,.btn-outline:focus{background:var(--primary);color:#fff}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* ===== Header ===== */
+  header.site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(31,78,95,.96);
+    backdrop-filter:blur(8px);
+    color:#fff;
+    box-shadow:0 2px 14px rgba(0,0,0,.14);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .logo{
+    font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav.main-nav ul{display:flex;gap:1.35rem;font-size:.95rem}
+  nav.main-nav a{position:relative;padding:.25rem 0;opacity:.9;transition:opacity .2s}
+  nav.main-nav a::after{
+    content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus{opacity:1}
+  nav.main-nav a:hover::after,nav.main-nav a:focus::after{width:100%}
+  .nav-actions{display:flex;align-items:center;gap:.6rem}
+  .search-box{display:flex;align-items:center;background:rgba(255,255,255,.14);border-radius:999px;padding:.3rem .5rem .3rem .9rem}
+  .search-box input{
+    background:transparent;border:none;color:#fff;font-size:.88rem;width:8.5rem;outline:none;
+  }
+  .search-box input::placeholder{color:rgba(255,255,255,.6)}
+  .search-box button{
+    background:var(--accent);border:none;color:#fff;border-radius:999px;
+    padding:.35rem .85rem;font-size:.82rem;cursor:pointer;transition:background .2s;
+  }
+  .search-box button:hover{background:#bf6f18}
+  .menu-toggle{
+    display:none;background:transparent;border:1px solid rgba(255,255,255,.5);
+    color:#fff;border-radius:8px;padding:.35rem .6rem;font-size:1.1rem;cursor:pointer;
+  }
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(135deg,#133340 0%,#1f4e5f 52%,#2f7a8c 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(217,131,36,.32),transparent 42%),
+               radial-gradient(circle at 12% 88%,rgba(47,122,140,.55),transparent 46%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:4.2rem 0 4.6rem}
+  .hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;font-weight:800;letter-spacing:.02em;margin-bottom:1rem}
+  .hero h1 em{font-style:normal;color:#ffce8a}
+  .hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.86);max-width:36rem;margin-bottom:1.7rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:1.9rem}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.9rem}
+  .hero-stats .num{font-size:1.55rem;font-weight:800;color:#ffce8a;display:block;line-height:1.2}
+  .hero-stats .lbl{font-size:.83rem;color:rgba(255,255,255,.72)}
+  .hero-figure{position:relative}
+  .hero-figure img{border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.18)}
+  .hero-badge{
+    position:absolute;left:-1rem;bottom:1.4rem;background:#fff;color:var(--primary-dark);
+    border-radius:12px;padding:.7rem 1.05rem;font-size:.83rem;font-weight:700;box-shadow:var(--shadow);
+  }
+  .hero-badge span{display:block;font-weight:500;color:var(--ink-soft);font-size:.76rem}
+
+  /* ===== Sections ===== */
+  section.block{padding:4rem 0}
+  .section-head{margin-bottom:2.2rem;max-width:44rem}
+  .eyebrow{
+    display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.18em;
+    color:var(--primary-light);background:rgba(47,122,140,.12);
+    padding:.25rem .8rem;border-radius:999px;margin-bottom:.75rem;text-transform:uppercase;
+  }
+  h2.title{font-size:clamp(1.35rem,2.4vw,1.85rem);font-weight:800;color:var(--primary-dark);line-height:1.35;margin-bottom:.7rem}
+  .section-head p{color:var(--ink-soft);font-size:.97rem}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+  .about-grid p{color:var(--ink-soft);margin-bottom:1rem}
+  .about-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .fact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;transition:transform .25s,box-shadow .25s}
+  .fact:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+  .fact strong{display:block;font-size:1.3rem;color:var(--primary)}
+  .fact span{font-size:.82rem;color:var(--ink-soft)}
+
+  /* Services cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem 1.4rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;left:0;top:0;width:100%;height:4px;
+    background:linear-gradient(90deg,var(--accent),var(--primary-light));opacity:0;transition:opacity .28s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:transparent}
+  .card:hover::before{opacity:1}
+  .card .ico{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:rgba(47,122,140,.12);color:var(--primary);font-weight:800;font-size:1.05rem;margin-bottom:1rem;
+  }
+  .card h3{font-size:1.08rem;color:var(--primary-dark);margin-bottom:.55rem}
+  .card p{font-size:.92rem;color:var(--ink-soft)}
+
+  /* Filter / news */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.4rem 1.05rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;
+    transition:all .2s;
+  }
+  .chip:hover{border-color:var(--primary-light);color:var(--primary)}
+  .chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .news-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+  }
+  .news-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+  .news-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .news-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+  .news-tag{font-size:.72rem;font-weight:700;color:var(--accent);letter-spacing:.06em;margin-bottom:.4rem}
+  .news-body h3{font-size:1.02rem;color:var(--primary-dark);line-height:1.5;margin-bottom:.5rem}
+  .news-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+  .news-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:1rem;font-size:.8rem;color:#7c8b92}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.3rem;background:rgba(217,131,36,.1);
+    border:none;color:var(--accent);border-radius:999px;padding:.3rem .7rem;font-size:.78rem;
+    cursor:pointer;font-weight:600;transition:all .2s;
+  }
+  .like-btn:hover{background:rgba(217,131,36,.22)}
+  .like-btn.liked{background:var(--accent);color:#fff}
+  .no-result{text-align:center;color:var(--ink-soft);padding:2.5rem 0;font-size:.95rem;grid-column:1/-1}
+
+  /* Highlights */
+  .highlights{background:linear-gradient(180deg,#eef5f6,#f4f8f9)}
+  .hl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+  .hl{
+    background:var(--card);border-radius:var(--radius);padding:1.5rem 1.2rem;
+    border:1px solid var(--line);transition:transform .25s,box-shadow .25s;
+  }
+  .hl:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+  .hl .num{font-size:1.7rem;font-weight:800;color:var(--primary-light);line-height:1;margin-bottom:.6rem}
+  .hl h3{font-size:1rem;color:var(--primary-dark);margin-bottom:.4rem}
+  .hl p{font-size:.86rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.85rem;max-width:56rem}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+    padding:1.05rem 1.3rem;font-size:.98rem;font-weight:700;color:var(--primary-dark);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q .arrow{transition:transform .25s;color:var(--primary-light);font-size:1rem}
+  .faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .faq-a p{padding:0 1.3rem 1.2rem;font-size:.92rem;color:var(--ink-soft)}
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(120deg,var(--primary-dark),var(--primary-light));
+    color:#fff;border-radius:20px;padding:2.8rem 2.2rem;text-align:center;
+    box-shadow:var(--shadow);
+  }
+  .cta-band h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:.7rem;font-weight:800}
+  .cta-band p{color:rgba(255,255,255,.85);max-width:38rem;margin:0 auto 1.6rem;font-size:.95rem}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
+
+  /* Footer */
+  footer.site-footer{background:var(--primary-dark);color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;margin-top:4rem;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+  .foot-brand .logo{margin-bottom:.9rem;color:#fff}
+  .foot-brand p{font-size:.86rem;color:rgba(255,255,255,.62);max-width:20rem}
+  .foot-col h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+  .foot-col li{margin-bottom:.55rem}
+  .foot-col a{color:rgba(255,255,255,.7);transition:color .2s}
+  .foot-col a:hover{color:#ffce8a}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.8rem;color:rgba(255,255,255,.5);
+  }
+  .foot-tools{display:flex;gap:1rem}
+
+  /* Toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+    background:var(--primary-dark);color:#fff;padding:.75rem 1.5rem;border-radius:999px;
+    font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:200;opacity:0;
+    transition:transform .35s,opacity .35s;pointer-events:none;
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(19,51,64,.55);z-index:150;
+    display:none;align-items:center;justify-content:center;padding:1.2rem;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:2rem 1.8rem;
+    box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;
+    animation:pop .28s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{color:var(--primary-dark);font-size:1.2rem;margin-bottom:.8rem}
+  .modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1.2rem}
+  .modal .close{
+    position:absolute;top:.7rem;right:.9rem;background:transparent;border:none;
+    font-size:1.35rem;color:var(--ink-soft);cursor:pointer;line-height:1;
+  }
+  .modal label{display:block;font-size:.85rem;font-weight:600;color:var(--primary-dark);margin-bottom:.35rem}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font-family:inherit;font-size:.9rem;margin-bottom:1rem;background:#fafcfc;
+  }
+  .modal input:focus,.modal textarea:focus{outline:none;border-color:var(--primary-light);background:#fff}
+
+  /* Back to top */
+  #backTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+    background:var(--primary);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .3s;z-index:90;
+  }
+  #backTop.show{opacity:1;visibility:visible}
+  #backTop:hover{background:var(--accent)}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem}
+    .hero-figure{order:-1;max-width:520px}
+    .cards,.news-grid{grid-template-columns:repeat(2,1fr)}
+    .hl-grid{grid-template-columns:repeat(2,1fr)}
+    .about-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-block}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:var(--primary-dark);
+      max-height:0;overflow:hidden;transition:max-height .35s ease;
+      box-shadow:0 14px 24px rgba(0,0,0,.25);
+    }
+    nav.main-nav.open{max-height:340px}
+    nav.main-nav ul{flex-direction:column;gap:0;padding:.5rem 1.4rem 1rem}
+    nav.main-nav li{border-bottom:1px solid rgba(255,255,255,.1)}
+    nav.main-nav a{display:block;padding:.85rem 0}
+    .search-box input{width:6rem}
+    .hero-stats{gap:1.3rem}
+    .cards,.news-grid,.hl-grid{grid-template-columns:1fr}
+    .fact-row{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta-band{padding:2.1rem 1.3rem}
+    section.block{padding:3rem 0}
+  }
+  @media (max-width:480px){
+    .search-box{display:none}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-badge{left:.4rem;bottom:.7rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="国严业久一二三首页"><span class="dot"></span>国严业久一二三</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">服务体系</a></li>
+        <li><a href="#insight">资讯精选</a></li>
+        <li><a href="#highlights">品牌价值</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索资讯关键词" aria-label="搜索资讯">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>国严业久一二三：以<em>严谨</em>立信，与<em>长久</em>同行</h1>
+        <p class="lead">国严业久一二三是一个专注品牌服务与内容沉淀的综合信息平台。我们把“严”的标准、“久”的耐心与“一二三”的清晰次序结合，为用户提供可信的信息、透明的流程与可持续的服务体验。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#services">了解服务体系</a>
+          <a class="btn btn-ghost" href="#insight">浏览品牌资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">9年+</span><span class="lbl">品牌沉淀</span></div>
+          <div><span class="num">120+</span><span class="lbl">服务场景</span></div>
+          <div><span class="num">96.8%</span><span class="lbl">用户满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="国严业久一二三品牌团队协作办公场景">
+        <div class="hero-badge">国严业久一二三<span>严谨 · 长久 · 有序</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2 class="title">关于国严业久一二三</h2>
+        <p>一个把标准、耐心与秩序写进日常的品牌。我们相信，真正值得信赖的服务来自清晰的规则与长期的坚持。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>国严业久一二三创立于2016年，起初只是一支专注流程梳理与服务标准化的小团队。我们观察到，许多用户在面对复杂选择时，缺少一份既严谨又易懂的说明。于是，团队以“国严业久”为精神内核——“国”代表本土责任，“严”代表标准底线，“业”代表专业深耕，“久”代表长期主义；而“一二三”则象征把复杂问题拆解为清晰、可执行的第一步。</p>
+          <p>经过多年发展，国严业久一二三逐步形成以品牌咨询、内容服务、用户支持为核心的三大方向。我们不追求短期声量，而是把每一次沟通、每一份资料、每一个流程都当作信任的积累。对用户而言，国严业久一二三意味着：信息不绕弯，承诺能兑现，问题有回应。</p>
+          <p>如今，国严业久一二三的足迹覆盖多个城市与行业场景。无论你是初次了解品牌，还是希望进一步合作，我们都欢迎你从这页开始，认识一个更真实、更有耐心的国严业久一二三。</p>
+          <div class="fact-row">
+            <div class="fact"><strong>2016</strong><span>品牌创立年份</span></div>
+            <div class="fact"><strong>3大</strong><span>核心业务方向</span></div>
+            <div class="fact"><strong>全国</strong><span>服务覆盖网络</span></div>
+          </div>
+        </div>
+        <div class="about-figure">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="国严业久一二三团队围绕流程与标准展开讨论">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="block" id="services" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务体系</span>
+        <h2 class="title">国严业久一二三的三层服务结构</h2>
+        <p>对应“一二三”的命名逻辑，我们把服务拆解为基础支持、专业深化与长期陪伴三个层次，让不同阶段的用户都能找到合适的入口。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">壹</div>
+          <h3>基础信息支持</h3>
+          <p>面向初次接触国严业久一二三的用户，提供清晰的品牌说明、服务范围与常见问题解答。我们把专业术语翻译成易懂语言，帮助你用最短时间建立基本认知，减少信息不对称带来的犹豫。</p>
+        </article>
+        <article class="card">
+          <div class="ico">贰</div>
+          <h3>专业方案深化</h3>
+          <p>针对有明确需求的用户，国严业久一二三提供流程梳理、内容规划与场景适配建议。团队会结合具体使用场景，给出可落地的步骤与节点说明，让方案不只是停留在概念层面。</p>
+        </article>
+        <article class="card">
+          <div class="ico">叁</div>
+          <h3>长期陪伴服务</h3>
+          <p>合作不是终点。国严业久一二三为用户提供持续跟进与周期回访，记录使用反馈并优化细节。我们相信“久”的价值，正是在一次次小改进中慢慢显现出来的。</p>
+        </article>
+        <article class="card">
+          <div class="ico">严</div>
+          <h3>标准与质检</h3>
+          <p>严谨是国严业久一二三的底线。所有对外资料、服务流程与沟通话术都经过多轮校对，确保信息准确、边界清楚。用户在任何一个环节提出疑问，都能得到有依据的回答。</p>
+        </article>
+        <article class="card">
+          <div class="ico">久</div>
+          <h3>用户成长记录</h3>
+          <p>国严业久一二三为长期用户建立可回溯的使用记录，帮助用户看清自己的需求变化与服务进展。记录不涉隐私细节，只为让每一次沟通都有上下文、有延续性。</p>
+        </article>
+        <article class="card">
+          <div class="ico">合</div>
+          <h3>开放协作入口</h3>
+          <p>我们欢迎内容创作者、行业伙伴与服务商与我们联系。国严业久一二三提供公开的投稿与反馈通道，让外部声音能够进入品牌改进流程，共同完善服务体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight / news with filter -->
+  <section class="block" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯精选</span>
+        <h2 class="title">国严业久一二三的品牌观察</h2>
+        <p>来自一线服务的观察与记录。用标签筛选感兴趣的方向，看看国严业久一二三最近在关注什么。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="品牌">品牌观察</button>
+        <button class="chip" data-filter="服务">服务体验</button>
+        <button class="chip" data-filter="用户">用户故事</button>
+        <button class="chip" data-filter="趋势">行业趋势</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+
+        <article class="news-card" data-cat="品牌">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80" alt="国严业久一二三品牌标准化流程研讨会议">
+          <div class="news-body">
+            <div class="news-tag">品牌观察</div>
+            <h3>国严业久一二三完成新一轮服务标准梳理</h3>
+            <p>本次梳理覆盖资料说明、沟通节点与回访机制，进一步明确“严谨”在具体服务中的落地方式，让用户在每个环节都能感受到一致的标准。</p>
+            <div class="news-meta">
+              <span>2026-11-20 · 品牌组</span>
+              <button class="like-btn" data-like>♥ <span class="cnt">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="服务">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" alt="国严业久一二三服务流程步骤拆解示意图">
+          <div class="news-body">
+            <div class="news-tag">服务体验</div>
+            <h3>把复杂流程拆成“一二三”的三步法</h3>
+            <p>国严业久一二三在一线服务中发现，用户最怕的不是步骤多，而是不知道下一步是什么。三步拆解法帮助用户先看清全貌，再逐步推进。</p>
+            <div class="news-meta">
+              <span>2026-11-08 · 服务组</span>
+              <button class="like-btn" data-like>♥ <span class="cnt">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="用户">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="国严业久一二三用户交流与反馈场景">
+          <div class="news-body">
+            <div class="news-tag">用户故事</div>
+            <h3>一位长期用户的三年记录：从观望到信任</h3>
+            <p>来自杭州的用户分享，她最初关注国严业久一二三时只看重效率，后来更看重沟通中的确定性。三年间，她一共留下17条反馈，其中12条被采纳。</p>
+            <div class="news-meta">
+              <span>2026-10-26 · 用户组</span>
+              <button class="like-btn" data-like>♥ <span class="cnt">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="趋势">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80" alt="国严业久一二三行业趋势数据观察">
+          <div class="news-body">
+            <div class="news-tag">行业趋势</div>
+            <h3>从“快增长”转向“稳交付”的行业信号</h3>
+            <p>越来越多用户开始关注可持续的服务关系，而非一次性成交。国严业久一二三认为，这一变化与“长久主义”的判断高度吻合，也将继续投入长期能力建设。</p>
+            <div class="news-meta">
+              <span>2026-10-12 · 研究组</span>
+              <button class="like-btn" data-like>♥ <span class="cnt">77</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="品牌">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=80" alt="国严业久一二三品牌视觉与资料校对环节">
+          <div class="news-body">
+            <div class="news-tag">品牌观察</div>
+            <h3>国严业久一二三的资料为什么总在改第三稿</h3>
+            <p>“严”不只是口号。团队内部有个不成文的规定：任何对外材料至少经过三轮校对。第三稿之后，往往才敢交付到用户手中。</p>
+            <div class="news-meta">
+              <span>2026-09-29 · 品牌组</span>
+              <button class="like-btn" data-like>♥ <span class="cnt">143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="服务">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80" alt="国严业久一二三团队复盘与改进会议">
+          <div class="news-body">
+            <div class="news-tag">服务体验</div>
+            <h3>一次回访的价值：把问题留在内部解决</h3>
+            <p>国严业久一二三的周期回访并非走过场。团队会记录每一次回访中的细节问题，在内部复盘后形成改进项，尽量在用户察觉之前完成优化。</p>
+            <div class="news-meta">
+              <span>2026-09-15 · 服务组</span>
+              <button class="like-btn" data-like>♥ <span class="cnt">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="no-result" id="noResult" style="display:none">暂未找到相关资讯，换个标签或关键词试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="block highlights" id="highlights">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌价值</span>
+        <h2 class="title">国严业久一二三坚持的四件事</h2>
+        <p>价值观不是写在墙上的句子，而是每天做选择时的依据。这四件事，构成了国严业久一二三的日常。</p>
+      </div>
+      <div class="hl-grid">
+        <div class="hl">
+          <div class="num">01</div>
+          <h3>信息透明</h3>
+          <p>能说清楚的就说明白，不能承诺的绝不含糊。国严业久一二三把边界讲在合作之前。</p>
+        </div>
+        <div class="hl">
+          <div class="num">02</div>
+          <h3>标准可查</h3>
+          <p>流程节点、资料版本与反馈记录均可回溯，让“严谨”成为看得见的过程。</p>
+        </div>
+        <div class="hl">
+          <div class="num">03</div>
+          <h3>沟通有温度</h3>
+          <p>标准之外仍要有人情味。国严业久一二三要求每一次沟通都先理解，再给方案。</p>
+        </div>
+        <div class="hl">
+          <div class="num">04</div>
+          <h3>改进有回音</h3>
+          <p>用户的每条反馈都会进入记录。被采纳的建议，我们会清楚告知改进结果。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 class="title">关于国严业久一二三，你可能想问</h2>
+        <p>我们把高频问题整理在这里，点击展开查看。若仍有疑问，欢迎通过页面底部入口联系我们。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国严业久一二三这个名字有什么含义？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>“国严业久”代表本土责任、标准底线、专业深耕与长期主义，“一二三”则象征把复杂问题拆解成清晰次序。国严业久一二三希望用这套理念，帮助用户更从容地做选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何开始与国严业久一二三合作？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>你可以先浏览本页的服务体系与资讯内容，形成初步判断，然后通过底部“联系我们”入口留言。我们会在工作日内回复，并根据你的场景给出下一步建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国严业久一二三的资讯内容可以转载吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>欢迎在注明来源“国严业久一二三”的前提下进行非商业转载。如需商业使用或整篇引用，请先与我们取得联系，获得书面确认后再使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">反馈的问题一般多久会有回应？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>国严业久一二三承诺在工作日24小时内给出初步回应。涉及多方核对的问题，我们会在3个工作日内同步处理进度，避免反馈石沉大海。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌是否接受外部投稿与合作？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>接受。国严业久一二三设有公开的投稿与协作入口，内容需与品牌服务、用户体验或行业观察相关。我们会认真阅读每一份来稿，并在合适时回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>从“一二三”开始，认识国严业久一二三</h2>
+        <p>无论你只是想了解更多，还是已有明确需求，我们都愿意先听你说。留下联系方式或直接复制本页链接分享给需要的人，都是对国严业久一二三的支持。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openContact">联系我们</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="openSubmit">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="dot"></span>国严业久一二三</a>
+        <p>以严谨立信，与长久同行。国严业久一二三致力于提供清晰、可信、可持续的品牌服务与内容支持。</p>
+      </div>
+      <div class="foot-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">服务体系</a></li>
+          <li><a href="#insight">资讯精选</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#services">基础信息支持</a></li>
+          <li><a href="#services">专业方案深化</a></li>
+          <li><a href="#services">长期陪伴服务</a></li>
+          <li><a href="#highlights">品牌价值</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系国严业久一二三</h4>
+        <ul>
+          <li>邮箱：hello@guoyanyejius.com</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+          <li><a href="#contact">在线留言</a></li>
+          <li><a href="#contact">投稿与合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2016–2026 国严业久一二三 版权所有</span>
+      <div class="foot-tools">
+        <a href="#top">回到顶部</a>
+        <span>本站内容仅用于品牌信息展示</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 联系弹窗 -->
+<div class="modal-mask" id="contactModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="contactTitle">联系国严业久一二三</h3>
+    <p>留下你的联系方式与简要需求，我们会在工作日尽快回复。</p>
+    <form id="contactForm">
+      <label for="cName">称呼</label>
+      <input id="cName" type="text" placeholder="怎么称呼你" required>
+      <label for="cMsg">需求简述</label>
+      <textarea id="cMsg" rows="3" placeholder="简单描述你关注的方向" required></textarea>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交</button>
+    </form>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">向国严业久一二三投稿</h3>
+    <p>欢迎分享与品牌服务、用户体验或行业观察相关的内容。我们会认真阅读每一份来稿。</p>
+    <form id="submitForm">
+      <label for="sTitle">稿件标题</label>
+      <input id="sTitle" type="text" placeholder="给你的内容起个名字" required>
+      <label for="sEmail">联系邮箱</label>
+      <input id="sEmail" type="email" placeholder="用于回复的联系方式" required>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(cnt.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      cnt.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '感谢你的点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---- 标签筛选 ---- */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#newsGrid .news-card');
+  var noResult = document.getElementById('noResult');
+
+  function applyFilter(term, cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var matchCat = (!cat || cat === 'all' || card.dataset.cat === cat);
+      var matchTerm = (!term || text.indexOf(term) > -1);
+      var show = matchCat && matchTerm;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(document.getElementById('searchInput').value.trim().toLowerCase(), chip.dataset.filter);
+    });
+  });
+
+  /* ---- 搜索过滤 ---- */
+  var searchInput = document.getElementById('searchInput');
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    var term = searchInput.value.trim().toLowerCase();
+    var activeChip = document.querySelector('#filterBar .chip.active');
+    applyFilter(term, activeChip ? activeChip.dataset.filter : 'all');
+    if(term){
+      showToast(term ? '已按“' + searchInput.value.trim() + '”筛选资讯' : '请输入关键词');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---- 弹窗 ---- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    m.setAttribute('aria-hidden','false');
+    var input = m.querySelector('input, textarea');
+    if(input) setTimeout(function(){ input.focus(); }, 80);
+  }
+  function closeModal(m){
+    m.classList.remove('show');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openContact').addEventListener('click', function(){ openModal('contactModal'); });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask || e.target.hasAttribute('data-close')) closeModal(mask);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(closeModal);
+    }
+  });
+
+  /* ---- 表单提交 ---- */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('contactModal'));
+    this.reset();
+    showToast('已收到你的留言，我们会尽快回复');
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('submitModal'));
+    this.reset();
+    showToast('投稿已提交，感谢你的支持');
+  });
+
+  /* ---- 复制链接 ---- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('当前浏览器不支持自动复制'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---- 回到顶部 ---- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
